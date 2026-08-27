@@ -1,0 +1,4 @@
+// Exemplo 2 - primeiros elementos
+const numeros = [10, 20, 30, 40, 50];
+const primeirosTres = numeros.slice(0, 3);
+console.log("Primeiros três números:", primeirosTres); // [10, 20, 30]
